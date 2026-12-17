@@ -2,7 +2,7 @@
 
 class SortLayer;
 
-class MyScrollLayer : public ScrollLayer {
+class ProScrollLayer : public ScrollLayer {
   
 private:
     
@@ -12,10 +12,10 @@ private:
     void ccTouchMoved(CCTouch*, CCEvent*) override;
     void ccTouchEnded(CCTouch*, CCEvent*) override;
 
-    MyScrollLayer(SortLayer*, const CCRect&, bool, bool);
+    ProScrollLayer(SortLayer*, const CCRect&, bool, bool);
     
 public:
 
-    static MyScrollLayer* create(SortLayer*, const CCSize&, bool, bool);
+    static ProScrollLayer* create(SortLayer*, const CCSize&, bool, bool);
     
 };

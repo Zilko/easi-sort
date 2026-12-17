@@ -1,5 +1,5 @@
 #include "SortLayer.hpp"
-#include "MyScrollLayer.hpp"
+#include "ProScrollLayer.hpp"
 #include <ranges>
 
 void SortLayer::updateCells() {
@@ -176,7 +176,7 @@ void SortLayer::updateCells() {
             m_browserLayer->loadPage(m_browserLayer->m_searchObject);
             m_browserLayer->m_list->m_listView->m_tableView->m_contentLayer->setPositionY(prevY);
 
-            CCTouchDispatcher::get()->registerForcePrio(this, 2);
+            CCTouchDispatcher::get()->registerForcePrio(this, 2, 0);
         }
     }
 }
@@ -381,7 +381,7 @@ bool SortLayer::init() {
     
     float gap = 5.f;
     
-    m_scroll = MyScrollLayer::create(this, {162, 200}, true, true);
+    m_scroll = ProScrollLayer::create(this, {162, 200}, true, true);
     m_scroll->m_contentLayer->setLayout(
         ColumnLayout::create()
             ->setGap(gap)

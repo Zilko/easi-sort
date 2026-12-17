@@ -2,7 +2,7 @@
 
 #include "Cell.hpp"
 
-class MyScrollLayer;
+class ProScrollLayer;
 
 class SortLayer : public Popup {
   
@@ -14,7 +14,7 @@ private:
     
     Border* m_border = nullptr;
     
-    MyScrollLayer* m_scroll = nullptr;
+    ProScrollLayer* m_scroll = nullptr;
     
     Cell* m_movingCell = nullptr;
     Cell* m_movingCellCopy = nullptr;
