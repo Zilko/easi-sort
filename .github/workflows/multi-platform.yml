@@ -41,7 +41,7 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           sdk: v6.1.0
-          bindings: geode-sdk/bindings
+          bindings: Zilko/bindings
           build-config: ${{ matrix.config.build-type || 'Release' }}
           export-pdb: true
           bindings-ref: main
