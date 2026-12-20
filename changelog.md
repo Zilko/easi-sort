@@ -1,3 +1,7 @@
+# v1.1.3
+
+* fixed trash button if u had compact lists mod installed
+
 # v1.1.2
 
 * port
